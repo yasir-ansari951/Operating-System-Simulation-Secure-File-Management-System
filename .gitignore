@@ -1,0 +1,23 @@
+﻿# Virtual Environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Database
+*.db
+
+# Logs
+logs/
+*.log
+
+# Reports
+reports/
+
+# VS Code
+.vscode/
+
+# Environment
+.env

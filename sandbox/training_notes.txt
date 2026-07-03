@@ -1,0 +1,4 @@
+Ransomware incident response notes
+- Identify scope
+- Preserve evidence
+- Recover from backups

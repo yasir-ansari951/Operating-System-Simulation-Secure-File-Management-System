@@ -1,0 +1,12 @@
+{
+  "key_identifier": "SIM-20260625-154638-e4d887",
+  "created_at": "2026-06-25T15:46:38",
+  "encrypted_key": "gAAAAABqPQcOAc9G97EjI4UlNDXP0TQu-FjMpUhtZ0KIH7ytwizHeF4zXOlOxWngAQdwzB08gi9SV5f5oyagWj9Nfm2ybJyx_zxCiB4N817EpHT-BKRomotHThCfwbv6xLm4ZyJU5mV3",
+  "metadata": {
+    "run_id": "8f7a3124-0892-4e49-ba82-e32a2e7ffafa",
+    "sandbox": "C:\\Users\\abc\\OneDrive\\Desktop\\New folder (2)",
+    "planned_file_count": 4,
+    "filter_mode": "all"
+  },
+  "educational_notice": "Simulator key stored for authorized recovery inside the training application."
+}
