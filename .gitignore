@@ -21,3 +21,10 @@ reports/
 
 # Environment
 .env
+# Secrets
+vault/*.key
+vault/*.json
+
+# Keep folders
+!vault/.gitkeep
+!vault/backups/.gitkeep
